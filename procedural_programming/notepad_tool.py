@@ -246,7 +246,7 @@ def open_file():
 
     path = filedialog.askopenfilename(filetypes=FILE_TYPES)
 
-    # The user cancelled
+    # The user canceled
     if not path:
         return
 
@@ -284,7 +284,7 @@ def save_file_as():
     """Ask for a path and save the text there"""
     path = filedialog.asksaveasfilename(defaultextension=".txt", filetypes=FILE_TYPES)
 
-    # The user cancelled
+    # The user canceled
     if not path:
         return
 
