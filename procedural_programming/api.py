@@ -1,14 +1,3 @@
-"""
-Lab 2 (procedural paradigm): working with an external application through its API
-
-External application: the university schedule site orar.usarb.md, opened in Google Chrome.
-The program controls Chrome and calls the site's API (/api/getGroups and /api/getlessons)
-from inside it, the same way the site's own page does. Chrome can be closed at any time,
-the program keeps running (saved results can still be opened).
-
-Requirements (pip install undetected-chromedriver selenium) + Google Chrome
-"""
-
 import json
 import os
 from datetime import date
