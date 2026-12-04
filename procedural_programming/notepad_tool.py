@@ -5,7 +5,7 @@ from tkinter import filedialog, messagebox
 FILE_TYPES = [("Text files", "*.txt"), ("All files", "*.*")]
 
 # Encoding: the printable ASCII characters (from space to ~) move this many places
-CODE_SHIFT = 3
+CODE_SHIFT = 6
 FIRST_CHAR = 32
 CHAR_COUNT = 95
 
