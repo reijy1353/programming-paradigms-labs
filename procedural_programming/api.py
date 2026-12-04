@@ -42,10 +42,10 @@ fetch(url, {
 """
 
 # Global state of the program
-driver = None  # the Chrome window (None when Chrome is closed)
-csrf_token = None  # the security token the API asks for
-groups_cache = []  # the list of groups, downloaded only once
-last_result = None  # the last result received from the API (for saving)
+driver = None
+csrf_token = None
+groups_cache = []
+last_result = None
 
 
 # Connection (external application)
